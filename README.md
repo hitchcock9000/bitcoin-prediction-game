@@ -2,7 +2,7 @@
 
 ## 1. What I built
 
-This is a one-minute BTC/USD prediction game built with React, Next.js,
+This is a one-minute BTC/USD predition game built with React, Next.js,
 TypeScript and PostgreSQL. A player chooses **Higher** or **Lower**. A correct
 prediction adds one point; a wrong one removes one.
 
@@ -186,5 +186,5 @@ secret is configured. The health endpoint does not verify the cron schedule.
 - **Browser coverage is still light.** I would add a small Playwright suite for
   focus behaviour, hydration and the main mobile path.
 
-These are deliberate limits for a half-day assignment. The next step would be
+These are deliberate limits for something built in a day. The next step would be
 to clarify the product semantics before adding infrastructure.
